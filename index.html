@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Flavors&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app">
+        <div id="particles"></div>
+        <div class="navbar">
+            <h1 class="nav-title">Password Generator</h1>
+        </div>
+        <div class="container">
+            <input type="number" id="passwordLength" placeholder="Enter password length">
+            <div class="checkboxes">
+                <div class="option">
+                    <input type="checkbox" id="includeLowercase" checked>
+                    <label for="includeLowercase"> Include Lowercase Letters</label>
+                </div>
+                <div class="option">
+                    <input type="checkbox" id="includeUppercase" checked>
+                    <label for="includeUppercase"> Include Uppercase Letters</label>
+                </div>
+                <div class="option">
+                    <input type="checkbox" id="includeNumbers" checked>
+                    <label for="includeNumbers"> Include Numbers</label>
+                </div> 
+                <div class="option">
+                    <input type="checkbox" id="includeSymbols" checked>
+                    <label for="includeSymbols"> Include Symbols</label>
+                </div>
+            </div>
+            <button onclick="password_maker()" id="generateBtn">...Generate Password...</button>
+            <div class="result-box">
+            <p id="result"></p>  
+            <button onclick="copyPassword()" id="copyBtn">
+                <i class="fa-solid fa-copy"></i>
+            </button>     
+            </div>
+            
+        </div>
+
+    </div>
+    
+    
+</body>
+<script src="script.js"></script>
+</html>

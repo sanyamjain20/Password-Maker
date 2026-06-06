@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.app{
+    background-color: #12111a;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.navbar{
+    text-align: center;
+    padding: 20px;
+    font-size: 50px;
+    font-family: "Flavors";
+    color:#d946ef;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #110f1d;
+    width: 350px;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+    gap: 10px;
+    position: relative;
+    z-index: 1;
+}
+
+.checkboxes{
+    color :aliceblue;
+}
+
+.flavors-regular {
+  font-family: "Flavors", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+input{
+    border-radius: 5px;
+    padding: 10px;
+    border-color: #d946ef;
+    background-color: #1e1b2e;
+    color: white;
+    border: 2px solid #d946ef;
+    outline: none;
+}
+
+.result-box{
+    display: flex;
+    justify-content: center;
+    gap:10px;
+}
+
+#result{
+    text-align: center;
+
+}
+
+#generateBtn{
+    font-size: 20px;
+    font-family: "Flavors";
+    background-color: rgb(0, 0, 0);
+    border-radius: 15px;
+    border: 3px solid #d946ef;
+    color: white;
+    transition: 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+#generateBtn:hover{
+    background-color: #d946ef;
+    color: black;
+    transform: scale(1.05);
+}
+
+#copyBtn {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.2s ease;
+    display: none;
+}
+
+#copyBtn:hover {
+    transform: scale(1.2);
+    color: #d946ef;
+}
+
+p{
+    color:white;
+    font-size: 20px;
+}
+
+#particles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.particle {
+    position: absolute;
+    width: 3px;
+    height: 3px;
+    background: white;
+    border-radius: 50%;
+    opacity: 0.3;
+    box-shadow: 0 0 6px rgba(255,255,255,0.2);
+}
+
+@keyframes glow {
+    0% {
+        opacity: 0.1;
+        transform: scale(0.7);
+        filter: blur(0.5px);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.6);
+        filter: blur(0px);
+        box-shadow:
+            0 0 6px rgba(255,255,255,0.6),
+            0 0 14px rgba(255,255,255,0.3);
+    }
+
+    100% {
+        opacity: 0.1;
+        transform: scale(0.7);
+        filter: blur(0.5px);
+    }
+}
